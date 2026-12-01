@@ -11,7 +11,16 @@ This record holds my two individual deliverables. My group work (Deliverable 3) 
 
 **Status labels:** `planned` · `observed locally` · `observed in CI` · `observed hosted`. A plan, sketch or expected answer is not an executed test.
 
-**Stage:** Review 1 (Plan), due Nov 17, 2026. No hosted app is required yet; planned URLs are labeled.
+## Review 2 (Build), Dec 1, 2026
+
+| Part | Build record | Hosted |
+|---|---|---|
+| 1. Portfolio + career research | [review-2/1-portfolio.md](review-2/1-portfolio.md) | https://acw900.github.io/Portfolio/ |
+| 2. RAG app + technical research | [review-2/2-rag-app.md](review-2/2-rag-app.md) | https://savepoint.acw33firstliveproj.online/ask |
+
+## Review 1 (Plan), Nov 17, 2026
+
+The plans below are kept as submitted, plus later notes. Planned URLs are labeled.
 
 <!-- sections -->
 <details>
