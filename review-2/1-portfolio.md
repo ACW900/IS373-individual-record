@@ -10,7 +10,7 @@
 | Introduction | Top of the page: "I build apps people use, and ship them with automated pipelines." | observed hosted |
 | Target role | Box under the intro: AI automation / DevOps intern | observed hosted |
 | Navigation | Header: Projects · About · Contact | observed hosted |
-| Project sections | 7 project cards, newest first (Save Point → Raspberry Pi), each with "For" / "Ships via", bullets, tags and Code / Live links | observed hosted |
+| Project sections | 8 cards, newest first (Save Point → Raspberry Pi, including the group placeholder), each with "For" / "Ships via", bullets, tags and Code / Live links | observed hosted |
 | Case studies | Save Point, CI/CD pipeline and GameAtlas are marked **"Case study in progress"**; full write-ups are planned for Release/Improve | planned |
 | In-progress work | "In progress" box at the end of Projects (vector search + evaluation for Save Point, remote 3D printing) | observed hosted |
 | Group project | "Group Content System" card, labeled **Placeholder**: stage, my contribution so far, link to the team record; full case study at Release | observed hosted |
@@ -38,6 +38,7 @@ The hero line and the target-role box come from my Review 1 direction ("product-
 - Opened the hosted site on Nov 17 after GitHub Pages went live and confirmed the 7 cards, the links and the styling loaded. `observed hosted`
 - Checked the page at desktop and phone width in light and dark mode on a local preview (no sideways scrolling). `observed locally`
 - Checked the Review 2 changes on a local preview on Nov 30 (target-role box, 3 status labels, live-demo link). `observed locally`
+- Dec 1: confirmed the hosted site shows the target-role box, the group placeholder card and both LinkedIn links. `observed hosted`
 
 ## Help received
 
