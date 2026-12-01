@@ -13,6 +13,8 @@
 | Project sections | 7 project cards, newest first (Save Point → Raspberry Pi), each with "For" / "Ships via", bullets, tags and Code / Live links | observed hosted |
 | Case studies | Save Point, CI/CD pipeline and GameAtlas are marked **"Case study in progress"**; full write-ups are planned for Release/Improve | planned |
 | In-progress work | "In progress" box at the end of Projects (vector search + evaluation for Save Point, remote 3D printing) | observed hosted |
+| Group project | "Group Content System" card, labeled **Placeholder**: stage, my contribution so far, link to the team record; full case study at Release | observed hosted |
+| Contact | LinkedIn button in the intro and a Contact section (LinkedIn message + GitHub) | observed hosted |
 
 ## How one employer posting shaped the design
 
@@ -29,6 +31,7 @@ The hero line and the target-role box come from my Review 1 direction ("product-
 
 - Built the site as plain HTML/CSS on GitHub Pages instead of the CI/CD domain from my plan: free, separate from course infrastructure, and easy to keep after the semester. *(Change from plan.)*
 - Added the target-role box, the Save Point live-demo link and "Case study in progress" labels for Review 2 (commit `24ed604`).
+- Added a labeled group-project placeholder card and LinkedIn contact links (commit `495ffed`), because the portfolio brief asks for a group case study naming my contribution and a professional contact route.
 
 ## Checked (actually done)
 

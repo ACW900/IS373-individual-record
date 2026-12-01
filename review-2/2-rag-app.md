@@ -4,6 +4,15 @@
 **Repository:** https://github.com/ACW900/IS373_APPSTUDIO · [PR #8](https://github.com/ACW900/IS373_APPSTUDIO/pull/8) (branch `rag-001-build`, commit `9d9a5d5`, merged Dec 1) · App Studio submission kept as tag `app-studio-submission`
 **Stage:** Build, Dec 1, 2026. Status labels: `observed locally` · `observed hosted` · `planned`.
 
+| Quick links | |
+|---|---|
+| Source manifest (IDs, Steam IDs, titles, dates, permission note) | [app/rag_sources.json](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag_sources.json) |
+| Import record (live) | https://savepoint.acw33firstliveproj.online/sources |
+| One stored chunk (live) | https://savepoint.acw33firstliveproj.online/sources/S05#S05-C04 |
+| Code: import, chunking, search, answer | [app/rag.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag.py) · pages: [app/features/rag.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/features/rag.py) |
+| Checks | [tests/test_rag.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/tests/test_rag.py) · [CI on PR #8](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46564732316) |
+| Repeatable setup | [deploy/README.md](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/deploy/README.md) · [Dockerfile](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/Dockerfile) · [deploy/compose.yaml](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/deploy/compose.yaml) |
+
 ## The path, step by step
 
 | Step | What happens | Where to see it | Status |
@@ -56,6 +65,25 @@ On the hosted app (Dec 1): **Q2** answered with citations (above). **Q5** return
 - **Nothing is mocked in the app.** Tests use a stand-in for the model; the live app calls Groq. If the key is missing or Groq is down, the page says "model unavailable" and still shows the passages.
 - **Permission:** official Valve patch notes, shown as short passages with links back to Steam; the permission question to the instructor is still open.
 - **Limits:** 300-character questions, 20 per visitor per day, 300 per site per day; import is a server command, not a public route; the API key only lives in the server's `.env`.
+
+## Hosted operation and limits
+
+| | |
+|---|---|
+| Running revision | Commit `9d9a5d5` (branch `rag-001-build`, same code merged to `main` in PR #8), cloned to `~/apps/savepoint` on my DigitalOcean droplet |
+| How it runs | Docker container `savepoint` (Python 3.12, FastAPI/uvicorn, non-root user) on the shared `web` network; Caddy serves it over HTTPS. No port is open to the internet directly. |
+| Data | SQLite database in the `savepoint_data` Docker volume (survives restarts, checked Dec 1) |
+| Database | SQLite FTS5, `porter unicode61` tokenizer, BM25 with the hero name weighted 5× |
+| Model | Groq `openai/gpt-oss-20b`, `reasoning_effort: low`, max 800 output tokens; key only in the server's `deploy/.env` |
+| Usage limits | 300 characters per question; 20 questions per visitor per day; 300 per site per day; container memory capped at 512 MB |
+| Cost | Groq free tier (1,000 requests/day). At paid rates this would be about $0.10 per 1,000 questions (course cost handout, a calculation, not measured). Measured token use is planned for Release. |
+| Admin actions | Import is a server command (`python -m app.rag import`), not a web route; the question log `/admin/rag` is admin-only |
+
+## Changed / checked / next
+
+- **Changed:** built the import → keyword search → Groq answer path in Save Point, with citation pages and limits; hosted it at savepoint.acw33firstliveproj.online. Retrieval is the keyword baseline instead of my planned vectors (time), labeled above.
+- **Checked:** 13 automated checks (CI passed on PR #8 and `main`); real-data repeat import (`unchanged` ×5); Q1–Q5 retrieval against my expected chunks; hosted Q2 answer with a claim check, hosted Q5 abstain, citation link, restart persistence.
+- **Next (Release, Dec 3):** add sqlite-vec vector search with a recorded embedding model and compare it to this baseline on Q1–Q5; run generation for all 5 questions and record citation support; log token use per question; get the permission answer.
 
 ## Help received
 
