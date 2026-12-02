@@ -9,7 +9,7 @@
 
 | | |
 |---|---|
-| Running version | Commit `9d9a5d5` (PR #8, merged to `main` Dec 1). ⬜ After any new change: `git pull` on the server and record the new commit here. |
+| Running version | Commit `9d9a5d5` (PR #8, merged to `main` Dec 1). PR #9 (Dec 2) only added a test, so the running app code is unchanged. |
 | Setup steps | [deploy/README.md](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/deploy/README.md) (clone → `.env` → `docker compose up -d --build` → import) |
 | Configuration | SQLite FTS5 (`porter unicode61`, BM25, hero name 5×) · Groq `openai/gpt-oss-20b`, reasoning effort low, max 800 tokens · top 4 chunks · limits 300 chars / 20 per visitor / 300 per site per day |
 
@@ -25,7 +25,7 @@
 | Repeat an import | `docker compose exec savepoint python -m app.rag import` on the server | ✅ `local` Nov 30: `unchanged` ×5 · ✅ `CI`: test_repeat_import_stores_nothing_new · ⬜ hosted: expect `unchanged` ×5 and new `unchanged` rows on /sources | local · CI · hosted |
 | Changed content handled | edited copy replaces old chunks | ✅ `CI`: test_changed_source_replaces_old_chunks | CI |
 | Permissions: visitor | GET `/admin/rag` → 303 to login · GET `/api/admin` → 401 · POST `/admin/rag/import` and `/api/rag/import` → 404 (no web import route exists) | ✅ Dec 1 | hosted |
-| Permissions: member vs admin | member gets 403 on `/admin/rag`; admin sees the log | ✅ `local` Dec 2: new test `test_question_log_member_403_admin_200` (member 403 and sees no questions → promoted admin 200 and sees the log → demoted 403 again), branch `rag-002-member-403` · ⬜ `CI`: PR link · ⬜ hosted: make myself admin (deploy/README) and open `/admin/rag` | local · CI · hosted |
+| Permissions: member vs admin | member gets 403 on `/admin/rag`; admin sees the log | ✅ `local` Dec 2: new test `test_question_log_member_403_admin_200` (member 403 and sees no questions → promoted admin 200 and sees the log → demoted 403 again), branch `rag-002-member-403` · ✅ `CI`: [PR #9](https://github.com/ACW900/IS373_APPSTUDIO/pull/9) [check passed](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46986129331), [main after merge passed](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46986162313) · ⬜ hosted: make myself admin (deploy/README) and open `/admin/rag` | local · CI · hosted |
 | Automated checks | `tests/test_rag.py` + App Studio suite | ✅ [CI on PR #8](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46564732316), [CI on main](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46564749893) | CI |
 
 ## Evaluation: all five questions on the hosted app
