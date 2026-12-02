@@ -17,12 +17,12 @@
 
 | Check | How | Result | Where |
 |---|---|---|---|
-| Data survives a restart | `docker compose restart savepoint`, then `/sources` | ✅ Dec 1: S01–S05 still there, same versions. ⬜ Redo once for Release. | hosted |
+| Data survives a restart | `docker compose restart savepoint`, then `/sources` | ✅ Dec 1 and again Dec 2 (`docker compose restart savepoint`): healthy, S01–S05 still there with the same chunk counts and versions. | hosted |
 | Supported question | Q2 "Did Celeste's Shining Wonder get weaker?" | ✅ Dec 1: cited answer (S02-C03, S05-C04); numbers match; missed the cooldown change | hosted |
 | Question the sources can't **fully** answer | "Why did Valve nerf Celeste's Shining Wonder?" (passages show *what* changed, not *why*) | ⚠️ Dec 2: found S05-C04 and S02-C03 and listed the changes correctly with citations, and **did not invent a reason**, but **did not say the patch notes don't explain why**. Expected an explicit "the notes don't give a reason". | hosted |
 | Unanswerable question | Q5 "When is the next Deadlock patch coming out?" | ✅ Dec 1: no passages, model not called | hosted |
 | Citations checked | Open each cited chunk and compare every claim | ✅ Dec 2: every number in Q1, Q2, Q3, Q4 and the partial answer matches the chunk it cites. Problems are **missing** information (Q2 cooldown, Q4 Oct 14 changes), not wrong numbers. | hosted |
-| Repeat an import | `docker compose exec savepoint python -m app.rag import` on the server | ✅ `local` Nov 30: `unchanged` ×5 · ✅ `CI`: test_repeat_import_stores_nothing_new · ⬜ hosted: expect `unchanged` ×5 and new `unchanged` rows on /sources | local · CI · hosted |
+| Repeat an import | `docker compose exec savepoint python -m app.rag import` on the server | ✅ `local` Nov 30: `unchanged` ×5 · ✅ `CI`: test_repeat_import_stores_nothing_new · ✅ hosted Dec 2: printed `unchanged` ×5; [/sources](https://savepoint.acw33firstliveproj.online/sources) shows 5 new `unchanged` rows (22:37 UTC), no duplicates | local · CI · hosted |
 | Changed content handled | edited copy replaces old chunks | ✅ `CI`: test_changed_source_replaces_old_chunks | CI |
 | Permissions: visitor | GET `/admin/rag` → 303 to login · GET `/api/admin` → 401 · POST `/admin/rag/import` and `/api/rag/import` → 404 (no web import route exists) | ✅ Dec 1 | hosted |
 | Permissions: member vs admin | member gets 403 on `/admin/rag`; admin sees the log | ✅ `local` Dec 2: new test `test_question_log_member_403_admin_200` (member 403 and sees no questions → promoted admin 200 and sees the log → demoted 403 again), branch `rag-002-member-403` · ✅ `CI`: [PR #9](https://github.com/ACW900/IS373_APPSTUDIO/pull/9) [check passed](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46986129331), [main after merge passed](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46986162313) · ⬜ hosted: make myself admin (deploy/README) and open `/admin/rag` | local · CI · hosted |
