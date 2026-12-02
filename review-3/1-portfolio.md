@@ -9,8 +9,8 @@ Plan (decided Dec 1): a **"Case studies" section on the homepage** with a short,
 
 | Case study | Homepage section | Detail page | Status |
 |---|---|---|---|
-| Individual: Save Point patch-notes assistant (RAG) | ⬜ | ⬜ `save-point-rag.html`: problem and reader → sources → how it works (import, chunks, search, answer) → design choices and alternatives → checks and results → limits → what I did vs. AI help | ⬜ |
-| Group content system | ⬜ | ⬜ `group-project.html`: problem, both candidate ideas, the plan, **my contribution so far**, what's next. Idea choice: **to be decided** with my partner, labeled as such | ⬜ |
+| Individual: Save Point patch-notes assistant (RAG) | ✅ card in "Case studies" | ✅ [save-point-rag.html](https://acw900.github.io/Portfolio/save-point-rag.html): problem → sources → how it works → choices and alternatives → checks and results → limits → my role (incl. AI help) → next | ✅ Dec 2 (`4613cab`, `d8a0581`) |
+| Group content system | ✅ card in "Case studies" | ✅ [group-project.html](https://acw900.github.io/Portfolio/group-project.html): brief, both candidate ideas, the plan, **my contribution so far**, what's next. Labeled **in progress · planning stage**; idea still to be decided | ✅ Dec 2 (`62f497c`) |
 
 ## Checks Canvas asks for
 
