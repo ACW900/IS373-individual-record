@@ -25,7 +25,7 @@
 | Repeat an import | `docker compose exec savepoint python -m app.rag import` on the server | ✅ `local` Nov 30: `unchanged` ×5 · ✅ `CI`: test_repeat_import_stores_nothing_new · ⬜ hosted: expect `unchanged` ×5 and new `unchanged` rows on /sources | local · CI · hosted |
 | Changed content handled | edited copy replaces old chunks | ✅ `CI`: test_changed_source_replaces_old_chunks | CI |
 | Permissions: visitor | GET `/admin/rag` → 303 to login · GET `/api/admin` → 401 · POST `/admin/rag/import` and `/api/rag/import` → 404 (no web import route exists) | ✅ Dec 1 | hosted |
-| Permissions: member vs admin | member gets 403 on `/admin/rag`; admin sees the log | ⬜ add a member-403 test (current test only covers visitors) · ⬜ hosted: make myself admin (deploy/README) and open `/admin/rag` | CI · hosted |
+| Permissions: member vs admin | member gets 403 on `/admin/rag`; admin sees the log | ✅ `local` Dec 2: new test `test_question_log_member_403_admin_200` (member 403 and sees no questions → promoted admin 200 and sees the log → demoted 403 again), branch `rag-002-member-403` · ⬜ `CI`: PR link · ⬜ hosted: make myself admin (deploy/README) and open `/admin/rag` | local · CI · hosted |
 | Automated checks | `tests/test_rag.py` + App Studio suite | ✅ [CI on PR #8](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46564732316), [CI on main](https://github.com/ACW900/IS373_APPSTUDIO/actions/runs/46564749893) | CI |
 
 ## Evaluation: all five questions on the hosted app
