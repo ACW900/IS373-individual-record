@@ -1,7 +1,7 @@
 # Review 3 (Checked Release) · 2. RAG app + technical research
 
 **Hosted app:** https://savepoint.acw33firstliveproj.online/ask · **Repository:** https://github.com/ACW900/IS373_APPSTUDIO
-**Stage:** Checked Release, due Dec 3, 2026, 1 p.m. ET. *Working page: items marked ⬜ are still to do.*
+**Stage:** Checked Release, due Dec 3, 2026, 1 p.m. ET.
 
 **Where each result came from:** `local` = my computer · `CI` = GitHub Actions · `hosted` = the live app on my droplet.
 
@@ -39,14 +39,15 @@
 | Q5 | unanswerable | When is the next Deadlock patch coming out? | none | none | ✅ abstained, model not called |
 
 **What this shows (Dec 2):** retrieval found the expected chunks for all 5 questions. Generation is where the errors are: Q4 dropped a whole patch, and the "why" question didn't admit the notes have no reasons. All results came from the hosted app (Groq `openai/gpt-oss-20b`, top 4 chunks). **Fix to try at Improve:** tell the model to include every passage dated on or after a "since" date, and to say plainly when the passages don't answer "why"; then rerun Q4 and the "why" question.
+
 ## Change from plan
 
 **Vector search moved from Release (Dec 3) to Improve (Dec 10).** Review 3 is about checking that the hosted app works; I'd rather check the keyword version thoroughly than add a new search method two days before the deadline. At Improve I'll add sqlite-vec with a recorded embedding model and compare it with this keyword baseline on the same five questions.
 
 ## Changed / checked / next
-- **Changed:** ⬜
-- **Checked:** ⬜
-- **Next:** vector search vs. keyword baseline; peer tries supported and missing-evidence questions (Improve, Dec 10).
+- **Changed:** added a test that members get 403 on the question log and admins get 200 ([PR #9](https://github.com/ACW900/IS373_APPSTUDIO/pull/9)); made my account admin on the hosted app; ran the full 5-question evaluation plus a "why" question on the hosted app; moved vector search to Improve (reason above). No app code changed since Build, so the hosted version is still `9d9a5d5`.
+- **Checked:** restart keeps the data (hosted, twice); repeat import stores nothing new (local, CI, hosted); changed content replaces old chunks (CI); visitor, member and admin permissions (hosted, CI); every citation in 5 answers checked line by line against its chunk (hosted); CI green on PR #8, PR #9 and `main`.
+- **Next (Improve, Dec 10):** fix the two answer problems (Q4 time range, "why" questions) and rerun them; show Markdown in answers properly; add vector search and compare it with this keyword baseline on Q1–Q5; a peer tries a supported and a missing-evidence question, I change something they found, and retest.
 
 ## Help received
-⬜ (same format as Review 2: what Claude did, what I did)
+Claude (an AI assistant) wrote the member-403 test, ran the hosted questions and the link and permission checks, compared each answer with its chunks, and drafted this page. I chose to move vectors to Improve, ran the server checks myself (repeat import, restart, making my account admin), logged in for the admin check, opened and merged PR #9, and reviewed the results.

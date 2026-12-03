@@ -1,7 +1,7 @@
 # Review 3 (Checked Release) · 1. Portfolio + career research
 
 **Hosted portfolio:** https://acw900.github.io/Portfolio/ · **Code:** https://github.com/ACW900/Portfolio
-**Stage:** Checked Release, due Dec 3, 2026, 1 p.m. ET. *Working page: items marked ⬜ are still to do.*
+**Stage:** Checked Release, due Dec 3, 2026, 1 p.m. ET.
 
 ## Case studies
 
@@ -22,9 +22,9 @@ Plan (decided Dec 1): a **"Case studies" section on the homepage** with a short,
 | Reading on a phone | Text readable without zooming, no sideways scrolling, buttons easy to tap | ✅ Dec 2 (Alex): Edge DevTools device emulation of a **Pixel 10** on the live site: readable, no sideways scroll, buttons easy to tap, opened a case study and LinkedIn. Then opened the live site on **my own phone**: looks the same, same results. Also passed phone-width previews Nov 17, Dec 1, Dec 2. `hosted` |
 
 ## Changed / checked / next
-- **Changed:** ⬜
-- **Checked:** ⬜
+- **Changed:** added two case study pages ([Save Point RAG](https://acw900.github.io/Portfolio/save-point-rag.html), [group project](https://acw900.github.io/Portfolio/group-project.html)) and a "Case studies" section after the project list that leads to them; linked them from the project cards and the top menu; updated the About line now that the RAG feature is live; removed an Information Systems minor I don't officially have; graduation shown as Fall 2027.
+- **Checked:** every link on the homepage and both case studies (14, all OK); LinkedIn and GitHub contact links; keyboard-only navigation in Edge; reading on my phone and an emulated Pixel 10. Details in the table above.
 - **Next:** a peer finds my target role and one piece of evidence; I fix what they struggled with and retest (Improve, Dec 10).
 
 ## Help received
-⬜
+Claude (an AI assistant) wrote the two case study pages and the homepage section from my project record and my answers, and ran the link check. I chose where the section goes, approved the wording (including saying on the public page that I used Claude as a coding assistant), chose to keep my teammate unnamed for now, and did the keyboard and phone checks myself.
