@@ -3,6 +3,13 @@
 **Hosted app:** https://savepoint.acw33firstliveproj.online/ask · **Repository:** https://github.com/ACW900/IS373_APPSTUDIO
 **Stage:** Checked Release, due Dec 3, 2026, 1 p.m. ET.
 
+| Quick links | |
+|---|---|
+| Sources | [Source manifest](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag_sources.json) (IDs, Steam IDs, titles, dates, permission note) · [live import record](https://savepoint.acw33firstliveproj.online/sources) |
+| Choices, alternatives and reasons | [Case study: "Choices and alternatives" table](https://acw900.github.io/Portfolio/save-point-rag.html#choices) (search, database, chunks, model, hosting) · [Review 1 plan](../README.md#2-individual-rag-app--technical-research) (vector vs. graph vs. keyword research) |
+| Earlier evidence | [Review 2 (Build) record](../review-2/2-rag-app.md) |
+| Code and checks | [app/rag.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag.py) · [tests/test_rag.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/tests/test_rag.py) · [PR #8](https://github.com/ACW900/IS373_APPSTUDIO/pull/8) · [PR #9](https://github.com/ACW900/IS373_APPSTUDIO/pull/9) |
+
 **Where each result came from:** `local` = my computer · `CI` = GitHub Actions · `hosted` = the live app on my droplet.
 
 ## Version and setup
