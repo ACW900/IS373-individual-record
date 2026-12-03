@@ -11,7 +11,7 @@ This record holds my two individual deliverables. My group work (Deliverable 3) 
 
 **Status labels:** `planned` · `observed locally` · `observed in CI` · `observed hosted`. A plan, sketch or expected answer is not an executed test.
 
-## Review 3 (Checked Release), Dec 3, 2026 · in progress
+## Review 3 (Checked Release), Dec 3, 2026
 
 | Part | Release record | Hosted |
 |---|---|---|

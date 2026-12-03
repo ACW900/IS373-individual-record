@@ -27,4 +27,4 @@ Plan (decided Dec 1): a **"Case studies" section on the homepage** with a short,
 - **Next:** a peer finds my target role and one piece of evidence; I fix what they struggled with and retest (Improve, Dec 10).
 
 ## Help received
-Claude (an AI assistant) wrote the two case study pages and the homepage section from my project record and my answers, and ran the link check. I chose where the section goes, approved the wording (including saying on the public page that I used Claude as a coding assistant), chose to keep my teammate unnamed for now, and did the keyboard and phone checks myself.
+Claude (an AI assistant) wrote the two case study pages and the homepage section from my project record and my answers, and ran the link check. I chose where the section goes, approved the wording (including saying on the public page that I used Claude as a coding assistant), and did the keyboard and phone checks myself. My teammate is called "a classmate" on the public page for now (the default, since I haven't asked him yet).
