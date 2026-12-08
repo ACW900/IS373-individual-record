@@ -64,7 +64,7 @@ Vector scores are cosine similarity (1.0 = same meaning). Hybrid uses the 0.66 c
 | Can't-answer question: what it said | ⬜ | ⬜ |
 | What confused them or what they didn't trust | ⬜ | ⬜ |
 
-- **Peer issue:** ⬜ [link]
+- **Peer issue:** [#2 Peer test: Save Point](https://github.com/ACW900/IS373-individual-record/issues/2) (opened Dec 5; tester: Dylan Hrusko) · findings ⬜
 - **What I changed:** ⬜
 - **What happened on the retry:** ⬜
 

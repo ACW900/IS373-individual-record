@@ -32,7 +32,7 @@
 | Where they got stuck or hesitated | ⬜ | ⬜ |
 | Time taken | ⬜ | ⬜ |
 
-- **Peer issue:** ⬜ [link to the GitHub issue]
+- **Peer issue:** [#1 Peer test: portfolio](https://github.com/ACW900/IS373-individual-record/issues/1) (opened Dec 5; tester: Dylan Hrusko) · findings ⬜
 - **What I changed because of it:** ⬜ [what + commit link]
 - **What happened on the retry:** ⬜
 
