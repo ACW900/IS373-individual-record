@@ -19,6 +19,16 @@
 | Homepage target-role line links straight to that evidence table | Shortest path from "what job" to "what proves it" | [index.html](https://acw900.github.io/Portfolio/) | ✅ live Dec 5 (`2b312b2`) |
 | Final demo hub page linking both case studies, the apps, code and records | Final product asks for one page that links to everything | [is373-final.html](https://acw900.github.io/Portfolio/is373-final.html) | ✅ live Dec 5 (`2b312b2`) |
 
+## Changed after the Dec 8 class review
+
+In class on Dec 8 the professor reviewed classmates' portfolios. His main point, for everyone: a recruiter reading on a phone gives about 10 seconds, so the homepage should feature the best project with a one-click way to try it, not a vague "explore my work" button. I applied that to mine.
+
+| Change | Why | Where | Status |
+|---|---|---|---|
+| Homepage hero now features Save Point with **Try it now** (opens the live app) and **How it works** (case study), plus an example question | One click from the homepage to my best working project; the old first button was "View work ↓" | [index.html](https://acw900.github.io/Portfolio/) | ✅ live Dec 9 ([`25f72f4`](https://github.com/ACW900/Portfolio/commit/25f72f4)); checked at phone width (375 px): the button is on the first screen |
+| Save Point case study: "no sign-up needed" line, a "More of my work" box at the end linking to Coverage | Same advice: a project page should lead to trying the project, then to other work | [save-point-rag.html](https://acw900.github.io/Portfolio/save-point-rag.html) | ✅ live Dec 9 (`25f72f4`) |
+| Coverage page and card: **Try it** buttons; status updated to 423 real job postings | The live site switched from test postings to real ones on Dec 9 | [group-project.html](https://acw900.github.io/Portfolio/group-project.html) | ✅ live Dec 9 (`25f72f4`) |
+
 ## Peer test (real classmate, not coached)
 
 **Task given:** "Open my portfolio. Tell me what job I'm aiming for. Then find one skill that job needs and the project that proves I have it."
@@ -37,9 +47,9 @@
 - **What happened on the retry:** ⬜
 
 ## Changed / checked / next
-- **Changed:** see the table above (Dec 5), plus ⬜ the peer-driven change.
+- **Changed:** see the tables above (Dec 5 and Dec 9), plus ⬜ the peer-driven change.
 - **Checked:** ⬜ peer first try and retry (table above). ⬜ Links on the new pages open (re-run the link check after the peer fix).
-- **Next:** present at the final demo (Dec 8 or 10); keep the hub page current through the final due time.
+- **Next:** present at the final demo (Dec 10); keep the hub page current through the final due time.
 
 ## Help received
 Claude (an AI assistant) wrote the new and rewritten pages from my project records and drafted this record. I chose what the pages say about my role, approved the wording, and ⬜ ran the peer test myself.
