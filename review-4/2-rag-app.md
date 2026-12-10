@@ -6,7 +6,7 @@
 | Quick links | |
 |---|---|
 | Sources | [Source manifest](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag_sources.json) · [live import record](https://savepoint.acw33firstliveproj.online/sources) |
-| Evaluation set | [app/rag_eval.json](https://github.com/ACW900/IS373_APPSTUDIO/blob/rag-005-answer-fixes/app/rag_eval.json) (Q1–Q5 from Review 3, expected chunks written before running) |
+| Evaluation set | [app/rag_eval.json](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/rag_eval.json) (Q1–Q5 from Review 3, expected chunks written before running) |
 | This stage's code | [ACW900/IS373_APPSTUDIO#10](https://github.com/ACW900/IS373_APPSTUDIO/pull/10) (commit `98a329c`) |
 | Earlier evidence | [Review 3 record](../review-3/2-rag-app.md) (the problems fixed here) · [Review 2 record](../review-2/2-rag-app.md) |
 | Case study | [save-point-rag.html](https://acw900.github.io/Portfolio/save-point-rag.html) |
@@ -46,7 +46,7 @@ Vector scores are cosine similarity (1.0 = same meaning). Hybrid uses the 0.66 c
 | Q4 | S04-C04, S05-C05 | ✅ | ✅ #1–2 · 0.679, 0.654 (but see the cutoff) | ✅ |
 | Q5 | none | ✅ none | ❌ always returns something; best 0.650 | ✅ none (at 0.66) |
 
-**Choosing the cutoff:** any cutoff that blocks Q5 (above 0.650) also drops Q4's Oct 14 chunk (0.654), which is the chunk Q4 needs. So **no cutoff gets vector-only search to 5/5**. Hybrid gets 5/5 at every cutoff from 0.655 to 0.67, because keyword search still brings the Oct 14 chunk. I set **0.66**, the middle of that range ([app/vectors.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/rag-005-answer-fixes/app/vectors.py)).
+**Choosing the cutoff:** any cutoff that blocks Q5 (above 0.650) also drops Q4's Oct 14 chunk (0.654), which is the chunk Q4 needs. So **no cutoff gets vector-only search to 5/5**. Hybrid gets 5/5 at every cutoff from 0.655 to 0.67, because keyword search still brings the Oct 14 chunk. I set **0.66**, the middle of that range ([app/vectors.py](https://github.com/ACW900/IS373_APPSTUDIO/blob/main/app/vectors.py)).
 
 **Default method: keyword (unchanged, recommended).** Keyword search already finds every expected chunk on all 5 questions, needs no outside service, and sends nothing to Google. Vector and hybrid stay as options on the Ask page.
 
